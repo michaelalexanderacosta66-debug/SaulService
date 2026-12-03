@@ -9,42 +9,6 @@
     : "dark";
   root.dataset.theme = storedTheme || preferredTheme;
 
-  const routeMap = {
-    "/index.html": "/",
-    "/servicios.html": "/servicios/",
-    "/nosotros.html": "/nosotros/",
-    "/historia.html": "/historia/",
-    "/clientes.html": "/clientes/",
-    "/ubicacion.html": "/ubicacion/",
-    "/proximamente.html": "/proximamente/",
-    "/privacidad.html": "/privacidad/",
-  };
-
-  const rewriteHtmlRoute = () => {
-    const pathname = window.location.pathname;
-    const sitePath = pathname.startsWith(siteRoot.pathname)
-      ? `/${pathname.slice(siteRoot.pathname.length)}`
-      : pathname;
-    const mapped = routeMap[sitePath];
-    if (sitePath === "/" || sitePath === "/index.html") {
-      if (sitePath !== "/")
-        history.replaceState(
-          null,
-          "",
-          `${siteRoot.pathname}${window.location.search}${window.location.hash}`,
-        );
-      return;
-    }
-    if (mapped && sitePath !== mapped) {
-      window.location.replace(
-        new URL(
-          `${mapped.slice(1)}${window.location.search}${window.location.hash}`,
-          siteRoot,
-        ).href,
-      );
-    }
-  };
-
   const updateBrandLogos = () => {
     document.querySelectorAll(".brand img").forEach((image) => {
       const logo =
@@ -213,7 +177,6 @@
   };
 
   updateBrandLogos();
-  rewriteHtmlRoute();
   initAdSlots();
   initServiceAccordions();
   requestAnimationFrame(() => root.classList.add("theme-ready"));

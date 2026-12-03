@@ -570,7 +570,6 @@ p { margin-bottom: 0; color: var(--color-muted); }
 .area-item { padding: 1rem; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-panel); color: var(--color-muted-strong); }
 .coming-label { display: inline-flex; padding: 0.45rem 0.7rem; margin-bottom: 1rem; border-radius: 999px; border: 1px solid rgba(255,184,41,0.3); background: rgba(255,184,41,0.07); color: var(--color-saffron-spark); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
 
-.reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale { opacity: 0; }
 .reveal.is-visible, .reveal-up.is-visible, .reveal-left.is-visible, .reveal-right.is-visible, .reveal-scale.is-visible { opacity: 1; transform: none; }
 .scroll-progress { position: fixed; inset: 0 auto auto 0; z-index: 1300; width: 100%; height: 3px; background: var(--color-accent); transform: scaleX(0); transform-origin: left center; pointer-events: none; }
 

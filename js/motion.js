@@ -15,7 +15,7 @@
         inView(element, () => {
           if (animatedElements.has(element)) return;
           animatedElements.add(element);
-          const keyframes = { opacity: [0, 1] };
+          const keyframes = {};
           if (element.classList.contains("reveal-left")) keyframes.x = [-26, 0];
           else if (element.classList.contains("reveal-right")) keyframes.x = [26, 0];
           else if (element.classList.contains("reveal-scale")) keyframes.scale = [0.97, 1];

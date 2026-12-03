@@ -1,144 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Conoce la historia de SAUL'S SERVICES: crecimiento, evolución y trayectoria desde sus inicios hasta convertirse en un centro de servicios profesionales." />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="./historia/" />
     <title>Historia | SAUL'S SERVICES</title>
-    <script src="./js/main.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="./css/style.css" />
+    <script>
+      window.location.replace(new URL("./historia/" + window.location.search + window.location.hash, window.location.href));
+    </script>
   </head>
-  <body data-theme="dark">
-    <header class="site-header">
-      <div class="container-general header-inner">
-        <a href="index.html" class="brand" aria-label="Inicio SAUL'S SERVICES">
-          <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
-          <span class="brand-text">
-            <small>Centro de Servicios</small>
-            SAUL'S SERVICES
-          </span>
-        </a>
-        <nav class="main-nav" data-nav-menu aria-label="Navegación principal">
-          <a class="nav-link" data-nav-link href="index.html">Inicio</a>
-          <a class="nav-link" data-nav-link href="servicios.html">Servicios</a>
-          <a class="nav-link" data-nav-link href="nosotros.html">Nosotros</a>
-          <a class="nav-link" data-nav-link href="historia.html">Historia</a>
-          <a class="nav-link" data-nav-link href="clientes.html">Clientes</a>
-          <a class="nav-link" data-nav-link href="ubicacion.html">Ubicación</a>
-        </nav>
-        <div class="nav-actions">
-          <button class="theme-toggle" data-theme-toggle type="button" aria-label="Cambiar a modo claro"><i class="fa-solid fa-moon"></i></button>
-          <button class="menu-toggle" data-nav-toggle type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
-        </div>
-      </div>
-    </header>
-
-    <main class="page-shell">
-      <div class="container-general page-header">
-        <div class="breadcrumb">Inicio / Historia</div>
-        <div class="page-headline"><h1>Historia</h1></div>
-      </div>
-
-      <div class="container-general page-body">
-        <div class="swiper history-slider">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide history-slide">
-              <article class="history-card">
-                <div class="history-year">2015</div>
-                <p>Inicio de la experiencia del fundador en digitación profesional, tecnología, servicio al cliente, ventas, organización y solución de problemas.</p>
-              </article>
-            </div>
-            <div class="swiper-slide history-slide">
-              <article class="history-card">
-                <div class="history-year">2018</div>
-                <p>Inicio de los servicios desde casa con una inversión inicial de RD$1,200 en una impresora.</p>
-              </article>
-            </div>
-            <div class="swiper-slide history-slide">
-              <article class="history-card">
-                <div class="history-year">Evolución</div>
-                <p>Crecimiento continuo, fruto de la confianza de los clientes, la constancia y la mejora constante en la atención.</p>
-              </article>
-            </div>
-            <div class="swiper-slide history-slide">
-              <article class="history-card">
-                <div class="history-year">Expansión</div>
-                <p>Incorporación de nuevos servicios, equipos, personal, procesos y espacios para atender mejor a la comunidad.</p>
-              </article>
-            </div>
-            <div class="swiper-slide history-slide">
-              <article class="history-card">
-                <div class="history-year">Actualidad</div>
-                <p>SAUL'S SERVICES se consolida como centro de servicios profesionales, con una identidad clara y un servicio orientado a apoyar a estudiantes, profesionales y emprendedores.</p>
-              </article>
-            </div>
-          </div>
-          <div class="history-slider-nav">
-            <button class="swiper-button history-prev" type="button" aria-label="Historia anterior"><i class="fa-solid fa-arrow-left"></i></button>
-            <div class="swiper-pagination history-pagination"></div>
-            <button class="swiper-button history-next" type="button" aria-label="Historia siguiente"><i class="fa-solid fa-arrow-right"></i></button>
-          </div>
-        </div>
-
-        <div class="quote-box">“No fue de un día para otro; fue disciplina, sacrificio y evolución.”</div>
-      </div>
-    </main>
-
-    <footer>
-      <div class="container-general footer-content">
-        <div>
-          <div class="footer-brand">
-            <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
-            <div><strong>SAUL'S SERVICES</strong></div>
-          </div>
-          <p>Centro de Servicios Profesionales para estudiantes, profesionales, emprendedores y público general.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Navegación</h4>
-          <ul class="footer-nav">
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="nosotros.html">Nosotros</a></li>
-            <li><a href="historia.html">Historia</a></li>
-            <li><a href="clientes.html">Clientes</a></li>
-            <li><a href="ubicacion.html">Ubicación</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Próximamente</h4>
-          <ul class="footer-nav"><li><a href="proximamente.html">Cursos y Capacitaciones</a></li></ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <ul class="footer-contact">
-            <li><a href="tel:+18492642744">+1 (849) 264-2744</a></li>
-            <li><a href="mailto:saulsservice@gmail.com">saulsservice@gmail.com</a></li>
-            <li><a href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer">Instagram</a></li>
-          </ul>
-          <div class="footer-socials">
-            <a class="social-link" href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer" aria-label="Instagram de SAUL'S SERVICES"><i class="fa-brands fa-instagram"></i></a>
-            <a class="social-link" href="https://wa.me/18492642744" target="_blank" rel="noreferrer" aria-label="WhatsApp de SAUL'S SERVICES"><i class="fa-brands fa-whatsapp"></i></a>
-            <a class="social-link" href="mailto:saulsservice@gmail.com" aria-label="Correo electrónico de SAUL'S SERVICES"><i class="fa-solid fa-envelope"></i></a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>Horario</h4>
-          <ul class="footer-hours">
-            <li><span>Lunes a sábado: 8:30 AM – 8:00 PM</span></li>
-            <li><span>Domingo: Cerrado</span></li>
-            <li><span>Frente Mirador Nte., San Juan de la Maguana 72000</span></li>
-            <li><a href="privacidad.html">Política de privacidad</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="container-general copy-row">© <span data-year></span> SAUL'S SERVICES. Todos los derechos reservados.</div>
-    </footer>
-
+  <body>
+    <p>Esta pagina se movio. <a href="./historia/">Continuar a Historia</a>.</p>
   </body>
 </html>

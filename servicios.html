@@ -1,159 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Explora los servicios de digitación, impresión, papelería, asesoría académica y apoyo digital de SAUL'S SERVICES." />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="./servicios/" />
     <title>Servicios | SAUL'S SERVICES</title>
-    <script src="./js/main.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="./css/style.css" />
+    <script>
+      window.location.replace(new URL("./servicios/" + window.location.search + window.location.hash, window.location.href));
+    </script>
   </head>
-  <body data-theme="dark">
-    <header class="site-header">
-      <div class="container-general header-inner">
-        <a href="index.html" class="brand" aria-label="Inicio SAUL'S SERVICES">
-          <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
-          <span class="brand-text">
-            <small>Centro de Servicios</small>
-            SAUL'S SERVICES
-          </span>
-        </a>
-        <nav class="main-nav" data-nav-menu aria-label="Navegación principal">
-          <a class="nav-link" data-nav-link href="index.html">Inicio</a>
-          <a class="nav-link" data-nav-link href="servicios.html">Servicios</a>
-          <a class="nav-link" data-nav-link href="nosotros.html">Nosotros</a>
-          <a class="nav-link" data-nav-link href="historia.html">Historia</a>
-          <a class="nav-link" data-nav-link href="clientes.html">Clientes</a>
-          <a class="nav-link" data-nav-link href="ubicacion.html">Ubicación</a>
-        </nav>
-        <div class="nav-actions">
-          <button class="theme-toggle" data-theme-toggle type="button" aria-label="Cambiar a modo claro"><i class="fa-solid fa-moon"></i></button>
-          <button class="menu-toggle" data-nav-toggle type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
-        </div>
-      </div>
-    </header>
-
-    <main class="page-shell">
-      <div class="container-general page-header">
-        <div class="breadcrumb">Inicio / Servicios</div>
-        <div class="page-headline">
-          <h1>Servicios</h1>
-        </div>
-      </div>
-
-      <div class="container-general page-body">
-        <section class="service-category">
-          <h2>Servicios académicos y de digitación</h2>
-          <div class="service-list">
-            <div class="mini-card"><strong>Digitación profesional</strong><p>Orden y precisión en la digitalización de documentos y contenidos.</p></div>
-            <div class="mini-card"><strong>Apoyo y acompañamiento académico</strong><p>Orientación para organizar y mejorar trabajos escolares y profesionales.</p></div>
-            <div class="mini-card"><strong>Tesis</strong><p>Apoyo en preparación y presentación de trabajos de investigación.</p></div>
-            <div class="mini-card"><strong>Monográficos</strong><p>Asistencia en documentos de estudio y desarrollo académico.</p></div>
-            <div class="mini-card"><strong>Proyectos de investigación</strong><p>Organización y estructura para proyectos con mejor claridad.</p></div>
-            <div class="mini-card"><strong>Informes de pasantía</strong><p>Documentación y presentación profesional para requisitos académicos.</p></div>
-            <div class="mini-card"><strong>Investigación-acción</strong><p>Soporte para trabajos con enfoque práctico y metodológico.</p></div>
-            <div class="mini-card"><strong>Organización y formato de documentos académicos</strong><p>Gestión visual y estructural para mejorar la presentación del documento.</p></div>
-            <div class="mini-card"><strong>Revisión y corrección de trabajos</strong><p>Revisión de contenido, presentación y redacción.</p></div>
-            <div class="mini-card"><strong>Tablas, gráficos y anexos</strong><p>Preparación de apoyos visuales para cierre académico y profesional.</p></div>
-            <div class="mini-card"><strong>Ensayos académicos</strong><p>Preparación de trabajos argumentativos con estructura clara.</p></div>
-            <div class="mini-card"><strong>Preparación de diapositivas profesionales</strong><p>Presentaciones con orden visual y alineación profesional.</p></div>
-            <div class="mini-card"><strong>Apoyo para presentaciones y sustentaciones</strong><p>Apoyo práctico para comunicar mejor sus ideas y resultados.</p></div>
-            <div class="mini-card"><strong>Currículum vitae profesional</strong><p>Redacción y presentación de perfiles profesionales.</p></div>
-            <div class="mini-card"><strong>Cartas y documentos profesionales</strong><p>Preparación de textos formales y profesionales.</p></div>
-          </div>
-        </section>
-
-        <section class="service-category">
-          <h2>Impresión y terminación de documentos</h2>
-          <div class="service-list">
-            <div class="mini-card"><strong>Impresiones</strong><p>Impresión de documentos con calidad visual y atención a detalles.</p></div>
-            <div class="mini-card"><strong>Empastados</strong><p>Presentación final con acabado ordenado y profesional.</p></div>
-            <div class="mini-card"><strong>Preparación e impresión de tesis y monográficos</strong><p>Documentos académicos terminados con buen formato y presentación.</p></div>
-            <div class="mini-card"><strong>Terminación y presentación profesional de documentos</strong><p>Acabado visual pensado para una buena impresión final.</p></div>
-            <div class="mini-card"><strong>Memorias USB y memorias tipo tarjeta</strong><p>Entrega práctica de contenidos digitales en formatos accesibles.</p></div>
-            <div class="mini-card"><strong>Copias y servicios relacionados con documentos</strong><p>Reproducción y apoyo para documentos de uso diario.</p></div>
-          </div>
-        </section>
-
-        <section class="service-category">
-          <h2>Papelería y servicios complementarios</h2>
-          <div class="service-list">
-            <div class="mini-card"><strong>Venta de materiales de oficina y papelería</strong><p>Productos útiles para estudiar, trabajar y organizar tareas.</p></div>
-            <div class="mini-card"><strong>Memorias USB</strong><p>Accesorios digitales para resguardar información personal o académica.</p></div>
-            <div class="mini-card"><strong>Artículos y suministros relacionados</strong><p>Materiales complementarios para completar otras necesidades.</p></div>
-            <div class="mini-card"><strong>Servicios de apoyo para estudiantes y profesionales</strong><p>Atención integral para facilitar procesos y tareas diarias.</p></div>
-          </div>
-        </section>
-
-        <section class="service-category">
-          <h2>Servicios digitales</h2>
-          <div class="service-list">
-            <div class="mini-card"><strong>Creación y edición de presentaciones</strong><p>Diseño y organización de diapositivas con estilo profesional.</p></div>
-            <div class="mini-card"><strong>Edición de documentos digitales</strong><p>Mejora y ajuste digital de archivos para su entrega y presentación.</p></div>
-            <div class="mini-card"><strong>Creación y edición de videos</strong><p>Soporte para contenidos visuales con presentación clara.</p></div>
-            <div class="mini-card"><strong>Instalación de Windows</strong><p>Apoyo técnico para equipos y procesos básicos de sistema.</p></div>
-            <div class="mini-card"><strong>Apoyo en procesos y plataformas digitales</strong><p>Orientación en herramientas y procesos digitales de uso cotidiano.</p></div>
-            <div class="mini-card"><strong>Servicios relacionados con inscripciones y procesos universitarios</strong><p>Asistencia práctica en trámites y procesos vinculados a la educación.</p></div>
-          </div>
-        </section>
-      </div>
-    </main>
-
-    <footer>
-      <div class="container-general footer-content">
-        <div>
-          <div class="footer-brand">
-            <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
-            <div><strong>SAUL'S SERVICES</strong></div>
-          </div>
-          <p>Centro de Servicios Profesionales para estudiantes, profesionales, emprendedores y público general.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Navegación</h4>
-          <ul class="footer-nav">
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="nosotros.html">Nosotros</a></li>
-            <li><a href="historia.html">Historia</a></li>
-            <li><a href="clientes.html">Clientes</a></li>
-            <li><a href="ubicacion.html">Ubicación</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Próximamente</h4>
-          <ul class="footer-nav"><li><a href="proximamente.html">Cursos y Capacitaciones</a></li></ul>
-        </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <ul class="footer-contact">
-            <li><a href="tel:+18492642744">+1 (849) 264-2744</a></li>
-            <li><a href="mailto:saulsservice@gmail.com">saulsservice@gmail.com</a></li>
-            <li><a href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer">Instagram</a></li>
-          </ul>
-          <div class="footer-socials">
-            <a class="social-link" href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer" aria-label="Instagram de SAUL'S SERVICES"><i class="fa-brands fa-instagram"></i></a>
-            <a class="social-link" href="https://wa.me/18492642744" target="_blank" rel="noreferrer" aria-label="WhatsApp de SAUL'S SERVICES"><i class="fa-brands fa-whatsapp"></i></a>
-            <a class="social-link" href="mailto:saulsservice@gmail.com" aria-label="Correo electrónico de SAUL'S SERVICES"><i class="fa-solid fa-envelope"></i></a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>Horario</h4>
-          <ul class="footer-hours">
-            <li><span>Lunes a sábado: 8:30 AM – 8:00 PM</span></li>
-            <li><span>Domingo: Cerrado</span></li>
-            <li><span>Frente Mirador Nte., San Juan de la Maguana 72000</span></li>
-            <li><a href="privacidad.html">Política de privacidad</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="container-general copy-row">© <span data-year></span> SAUL'S SERVICES. Todos los derechos reservados.</div>
-    </footer>
-
+  <body>
+    <p>Esta pagina se movio. <a href="./servicios/">Continuar a Servicios</a>.</p>
   </body>
 </html>
