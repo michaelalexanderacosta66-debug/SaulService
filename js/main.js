@@ -17,6 +17,35 @@
     });
   };
 
+  const preventRepeatedNavigation = () => {
+    document.addEventListener(
+      "click",
+      (event) => {
+        if (
+          event.detail < 2 ||
+          event.button !== 0 ||
+          event.metaKey ||
+          event.ctrlKey ||
+          event.shiftKey ||
+          event.altKey
+        )
+          return;
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+        const link = target.closest("a[href]");
+        if (
+          !link ||
+          link.hasAttribute("download") ||
+          (link.target && link.target !== "_self") ||
+          new URL(link.href).origin !== window.location.origin
+        )
+          return;
+        event.preventDefault();
+      },
+      true,
+    );
+  };
+
   const initAdSlots = () => {
     if (
       !document.querySelector("main") ||
@@ -177,6 +206,7 @@
   };
 
   updateBrandLogos();
+  preventRepeatedNavigation();
   initAdSlots();
   initServiceAccordions();
   requestAnimationFrame(() => root.classList.add("theme-ready"));
