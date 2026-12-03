@@ -264,7 +264,7 @@ p { margin-bottom: 0; color: var(--color-muted); }
   background:
     radial-gradient(circle at 66% 28%, rgba(255,184,41,0.15), transparent 18%),
     linear-gradient(90deg, rgba(5,11,18,0.88) 0%, rgba(5,11,18,0.72) 35%, rgba(5,11,18,0.38) 100%),
-    url('/img/ubicacion/local.jpeg') center/cover no-repeat;
+    url('../img/ubicacion/local.jpeg') center/cover no-repeat;
 }
 .hero::after {
   position: absolute; right: clamp(2rem, 10vw, 8rem); bottom: -16rem; width: min(42rem, 80vw); aspect-ratio: 1; border-radius: 50%;

@@ -1,6 +1,7 @@
 (function () {
   const advertisements = [];
   const root = document.documentElement;
+  const siteRoot = new URL("../", document.currentScript.src);
   const storedTheme = localStorage.getItem("saul-services-theme");
   const preferredTheme = window.matchMedia("(prefers-color-scheme: light)")
     .matches
@@ -21,31 +22,34 @@
 
   const rewriteHtmlRoute = () => {
     const pathname = window.location.pathname;
-    const mapped =
-      routeMap[pathname] || routeMap[pathname.replace(/\.html$/i, ".html")];
-    if (pathname === "/" || pathname === "/index.html") {
-      if (pathname !== "/")
+    const sitePath = pathname.startsWith(siteRoot.pathname)
+      ? `/${pathname.slice(siteRoot.pathname.length)}`
+      : pathname;
+    const mapped = routeMap[sitePath];
+    if (sitePath === "/" || sitePath === "/index.html") {
+      if (sitePath !== "/")
         history.replaceState(
           null,
           "",
-          "/" + window.location.search + window.location.hash,
+          `${siteRoot.pathname}${window.location.search}${window.location.hash}`,
         );
       return;
     }
-    if (mapped && pathname !== mapped) {
+    if (mapped && sitePath !== mapped) {
       window.location.replace(
-        mapped + window.location.search + window.location.hash,
+        new URL(
+          `${mapped.slice(1)}${window.location.search}${window.location.hash}`,
+          siteRoot,
+        ).href,
       );
     }
   };
 
   const updateBrandLogos = () => {
     document.querySelectorAll(".brand img").forEach((image) => {
-      const isFooter = Boolean(image.closest(".site-footer"));
-      image.src =
-        isFooter || root.dataset.theme === "dark"
-          ? "/img/logo-oscuro.jpeg"
-          : "/img/logo-claro.jpeg";
+      const logo =
+        root.dataset.theme === "dark" ? "logo-oscuro.jpeg" : "logo-claro.jpeg";
+      image.src = new URL(`img/${logo}`, siteRoot).href;
     });
   };
 
@@ -217,10 +221,10 @@
   const pagePath = window.location.pathname.replace(/\/$/, "") || "/";
   document.querySelectorAll("[data-nav-link]").forEach((link) => {
     const linkPath =
-      link
-        .getAttribute("href")
-        .replace(/\.html$/, "")
-        .replace(/\/$/, "") || "/";
+      new URL(link.getAttribute("href"), document.baseURI).pathname.replace(
+        /\/$/,
+        "",
+      ) || "/";
     if (linkPath === pagePath) link.setAttribute("aria-current", "page");
   });
 
