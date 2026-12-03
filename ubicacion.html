@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Encuentra a SAUL'S SERVICES en San Juan de la Maguana, República Dominicana, con dirección, mapa y galería del local." />
+    <title>Ubicación | SAUL'S SERVICES</title>
+    <script src="/js/main.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body data-theme="dark">
+    <header class="site-header">
+      <div class="container-general header-inner">
+        <a href="index.html" class="brand" aria-label="Inicio SAUL'S SERVICES">
+          <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
+          <span class="brand-text">
+            <small>Centro de Servicios</small>
+            SAUL'S SERVICES
+          </span>
+        </a>
+        <nav class="main-nav" data-nav-menu aria-label="Navegación principal">
+          <a class="nav-link" data-nav-link href="index.html">Inicio</a>
+          <a class="nav-link" data-nav-link href="servicios.html">Servicios</a>
+          <a class="nav-link" data-nav-link href="nosotros.html">Nosotros</a>
+          <a class="nav-link" data-nav-link href="historia.html">Historia</a>
+          <a class="nav-link" data-nav-link href="clientes.html">Clientes</a>
+          <a class="nav-link" data-nav-link href="ubicacion.html">Ubicación</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" data-theme-toggle type="button" aria-label="Cambiar a modo claro"><i class="fa-solid fa-moon"></i></button>
+          <button class="menu-toggle" data-nav-toggle type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <div class="container-general page-header">
+        <div class="breadcrumb">Inicio / Ubicación</div>
+        <div class="page-headline"><h1>Ubicación</h1></div>
+      </div>
+
+      <div class="container-general page-body">
+        <div class="location-grid">
+          <aside class="contact-card">
+            <h2>SAUL'S SERVICES</h2>
+            <p><strong>Frente Mirador Nte.</strong><br />San Juan de la Maguana 72000<br />República Dominicana</p>
+            <ul class="feature-list">
+              <li>Teléfono: +1 (849) 264-2744</li>
+              <li>Email: saulsservice@gmail.com</li>
+              <li>Instagram: @saulsservices</li>
+            </ul>
+          </aside>
+
+          <div class="map-wrap">
+            <div id="map" aria-label="Mapa de ubicación"></div>
+          </div>
+        </div>
+
+        <section class="section" style="padding-top:3rem;">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">El local</div>
+              <h2 class="section-title">Fotografías del local</h2>
+            </div>
+          </div>
+          <div class="gallery-grid" data-gallery>
+            <div class="gallery-card"><img src="img/ubicacion/local.jpeg" alt="Exterior del local de SAUL'S SERVICES" /></div>
+            <div class="gallery-card"><img src="img/ubicacion/local2.jpg" alt="Interior del local de SAUL'S SERVICES" /></div>
+            <div class="gallery-card"><img src="img/ubicacion/local3.jpg" alt="Espacio de trabajo de SAUL'S SERVICES" /></div>
+            <div class="gallery-card"><img src="img/ubicacion/setUp.jpeg" alt="Área de trabajo y atención" /></div>
+            <div class="gallery-card"><img src="img/ubicacion/setUp2.jpeg" alt="Equipos y espacio profesional" /></div>
+            <div class="gallery-card"><img src="img/ubicacion/setUp3.jpeg" alt="Servicio y atención del local" /></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="gallery-modal" id="gallery-modal" aria-modal="true" role="dialog">
+      <div class="gallery-modal-content">
+        <button class="gallery-close" id="gallery-close" aria-label="Cerrar vista ampliada"><i class="fa-solid fa-xmark"></i></button>
+        <img id="gallery-image" src="" alt="Vista ampliada del local" />
+      </div>
+    </div>
+
+    <footer>
+      <div class="container-general footer-content">
+        <div>
+          <div class="footer-brand">
+            <img class="brand-mark" src="img/logo-oscuro.jpeg" alt="Logo de SAUL'S SERVICES" />
+            <div><strong>SAUL'S SERVICES</strong></div>
+          </div>
+          <p>Centro de Servicios Profesionales para estudiantes, profesionales, emprendedores y público general.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-nav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="ubicacion.html">Ubicación</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Próximamente</h4>
+          <ul class="footer-nav"><li><a href="proximamente.html">Cursos y Capacitaciones</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+18492642744">+1 (849) 264-2744</a></li>
+            <li><a href="mailto:saulsservice@gmail.com">saulsservice@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer">Instagram</a></li>
+          </ul>
+          <div class="footer-socials">
+            <a class="social-link" href="https://www.instagram.com/saulsservices" target="_blank" rel="noreferrer" aria-label="Instagram de SAUL'S SERVICES"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-link" href="https://wa.me/18492642744" target="_blank" rel="noreferrer" aria-label="WhatsApp de SAUL'S SERVICES"><i class="fa-brands fa-whatsapp"></i></a>
+            <a class="social-link" href="mailto:saulsservice@gmail.com" aria-label="Correo electrónico de SAUL'S SERVICES"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Horario</h4>
+          <ul class="footer-hours">
+            <li><span>Lunes a sábado: 8:30 AM – 8:00 PM</span></li>
+            <li><span>Domingo: Cerrado</span></li>
+            <li><span>Frente Mirador Nte., San Juan de la Maguana 72000</span></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container-general copy-row">© <span data-year></span> SAUL'S SERVICES. Todos los derechos reservados.</div>
+    </footer>
+
+  </body>
+</html>

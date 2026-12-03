@@ -1,0 +1,5 @@
+Options -MultiViews
+RewriteEngine On
+
+RewriteRule ^$ index.html [L]
+RewriteRule ^(servicios|nosotros|historia|clientes|ubicacion|proximamente|privacidad)/?$ $1.html [L]
